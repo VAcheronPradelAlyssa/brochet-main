@@ -1,0 +1,22 @@
+{% extends 'base.html.twig' %}
+{% block body %}
+    <h1>{{ category.name }}</h1>
+
+    <div class="row">
+        {% for article in articles %}
+            <div class="col-md-4 mb-3">
+                <div class="card ml-3">
+                    <div class="card-body">
+                        <h5 class="card-title">{{ article.title }}</h5>
+                        <p class="card-text">{{ article.content | striptags | slice(0, 200) }}</p>
+                        <a href="{{ path('article_show', {'id': article.id}) }}" class="btne ">Voir l'article complet</a>
+                    </div>
+                </div>
+            </div>
+
+            {% if loop.index % 3 == 0 %}
+                </div><div class="row">
+            {% endif %}
+        {% endfor %}
+    </div>
+{% endblock %}

@@ -1,0 +1,143 @@
+<nav class="navbar navbar-expand-lg navbar-light bg-light">
+    <a class="navbar-brand" href="{{ path('home') }}">
+        <img src="{{ asset('images/logo.jpg') }}" alt="Logo" width="70" height="70">
+        
+    </a>
+
+    <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ml-auto">
+            <!--<li class="nav-item">
+                <a class="nav-link" href="{{ path('article_index') }}">Articles</a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="{{ path('category_index') }}">Catégories</a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="{{ path('edit_aappma') }}">Edit AAPPMA</a>
+            </li>-->
+            <li class="nav-item">
+        <a class="nav-link active" href="{{ path('home') }}">Accueil</a>
+    </li>
+                <li class="nav-item dropdown" id="aappmaDropdown">
+                <a class="nav-link dropdown-toggle " href="#" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                    L'AAPPMA
+                </a>
+                <div class="dropdown-menu" aria-labelledby="aappmaDropdown">
+                    <a class="dropdown-item " href="{{ path('category_ca') }}">Composition du CA</a>
+                    <a class="dropdown-item" href="{{ path('category_ag') }}">Assemblée Générale</a>
+                </div>
+            </li>
+            <li class="nav-item dropdown " id="activitesDropdown">
+                <a class="nav-link dropdown-toggle " href="#" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                    Activités
+                </a>
+                <div class="dropdown-menu" aria-labelledby="activitesDropdown">
+                    <a class="dropdown-item " href="{{ path('category_alevinage') }}">Alevinage</a>
+                    <a class="dropdown-item " href="{{ path('category_nettoyage_sites') }}">Nettoyage de Sites</a>
+                    <a class="dropdown-item " href="{{ path('category_nettoyage_departement') }}">Nettoyage Département</a>
+                    <a class="dropdown-item " href="{{ path('category_info_parc') }}">Informations et Parcours</a>
+                </div>
+            </li>
+            <li class="nav-item dropdown" id="regleDropdown">
+                <a class="nav-link dropdown-toggle " href="#" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                    Réglementation
+                </a>
+                <div class="dropdown-menu " aria-labelledby="regleDropdown">
+                    <a class="dropdown-item "  href="{{ path('category_rsg') }}">Règlement Spécifique Garderie</a>
+                    <a class="dropdown-item" href="{{ path('category_ap') }}">Arrêté Préfectoral</a>
+                </div>
+            </li>
+            <li class="nav-item dropdown" id="domaineDropdown">
+                <a class="nav-link dropdown-toggle" href="#" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                    Domaine Piscicole
+                </a>
+                <div class="dropdown-menu" aria-labelledby="domaineDropdown">
+                    <a class="dropdown-item " href="{{ path('category_presentation') }}">Présentation</a>
+                    <a class="dropdown-item " href="{{ path('category_cd') }}">Carte du Domaine</a>
+                    <a class="dropdown-item" href="{{ path('category_pcn') }}">Parcours Carpe de Nuit</a>
+                    <a class="dropdown-item " href="{{ path('category_poissons') }}">Les Poissons</a>
+                </div>
+            </li>
+            <li class="nav-item dropdown" id="manifDropdown">
+                <a class="nav-link dropdown-toggle " href="#" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                    Manifestations
+                </a>
+                <div class="dropdown-menu" aria-labelledby="manifDropdown">
+                    <a class="dropdown-item" href="{{ path('category_concours') }}">Concours</a>
+                    <a class="dropdown-item" href="{{ path('category_animations') }}">Animations</a>
+                    <a class="dropdown-item" href="{{ path('category_sir') }}">Site Inter. de Rieux</a>
+                </div>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link active" href="{{ path('category_bp') }}">Albums Photos</a>
+            </li>
+            <li class="nav-item dropdown" id="cartesDropdown">
+                <a class="nav-link dropdown-toggle" href="#" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                    Cartes et Réglementation
+                </a>
+                <div class="dropdown-menu" aria-labelledby="cartesDropdown">
+                    <a class="dropdown-item" href="{{ path('category_depositaires') }}">Les Dépositaires</a>
+                    <a class="dropdown-item" href="{{ path('category_sn') }}">Le Site National</a>
+                </div>
+            </li>
+            <li class="nav-item">
+            
+        
+                <a class="nav-link active" href="{{ path('category_sp') }}">Sites Partenaires</a>
+            </li>
+            {% if app.user %}
+        <li class="nav-item">
+            <span class="nav-link">Connecté en tant que {{ app.user.username }}</span>
+        </li>
+        <li class="nav-item">
+            <a class="nav-link" href="{{ path('app_logout') }}">Déconnexion</a>
+        </li>
+    {% endif %}
+        </ul>
+        
+    </div>
+    
+    
+</nav>
+
+<script>
+    function activateDropdown(dropdownId) {
+        const dropdown = document.getElementById(dropdownId);
+        dropdown.addEventListener('mouseover', function () {
+            this.querySelector('.dropdown-toggle').classList.add('show');
+            this.querySelector('.dropdown-menu').classList.add('show');
+        });
+        dropdown.addEventListener('mouseout', function () {
+            this.querySelector('.dropdown-toggle').classList.remove('show');
+            this.querySelector('.dropdown-menu').classList.remove('show');
+        });
+    }
+
+    function setActivePage() {
+        const path = window.location.pathname;
+        const navLinks = document.querySelectorAll('.navbar-nav .nav-link');
+
+        navLinks.forEach(link => {
+            if (link.getAttribute('href') === path) {
+                link.classList.add('active');
+            } else {
+                link.classList.remove('active');
+            }
+        });
+    }
+
+    // Activer chaque dropdown individuellement
+    activateDropdown('aappmaDropdown');
+    activateDropdown('manifDropdown');
+    activateDropdown('activitesDropdown');
+    activateDropdown('regleDropdown');
+    activateDropdown('domaineDropdown');
+    activateDropdown('cartesDropdown');
+
+    // Définir la page active lors du chargement de la page
+    window.addEventListener('load', setActivePage);
+</script>

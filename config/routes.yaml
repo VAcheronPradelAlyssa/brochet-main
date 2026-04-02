@@ -1,0 +1,175 @@
+controllers:
+    resource:
+        path: ../src/Controller/
+        namespace: App\Controller
+    type: attribute
+
+# config/routes.yaml
+home:
+    path: /
+    controller: App\Controller\HomeController::index
+# config/routes.yaml
+
+edit_aappma:
+    path: /edit-aappma
+    controller: 'App\Controller\HomeController::editAappma'
+    methods: ['GET', 'POST']
+
+# routes.yaml
+
+# Routes pour la gestion des catégories
+category_index:
+    path: '/categories'
+    controller: 'App\Controller\CategoryController::index'
+
+category_new:
+    path: '/category/new'
+    controller: 'App\Controller\CategoryController::new'
+
+
+category_edit:
+    path: '/category/{id}/edit'
+    controller: 'App\Controller\CategoryController::edit'
+
+
+
+category_delete:
+    path: '/category/{id}/'
+    controller: 'App\Controller\CategoryController::delete'
+    methods: ['POST']
+
+# Routes pour la gestion des articles
+article_index:
+    path: '/articles'
+    controller: 'App\Controller\ArticleController::index'
+
+article_new:
+    path: '/article/new'
+    controller: 'App\Controller\ArticleController::new'
+
+article_show:
+    path: '/article/{id}/show'
+    controller: 'App\Controller\ArticleController::show'
+
+article_edit:
+    path: '/article/{id}/edit'
+    controller: 'App\Controller\ArticleController::edit'
+
+article_delete:
+    path: '/article/{id}'
+    controller: 'App\Controller\ArticleController::delete'
+    methods: ['POST']
+
+category_alevinage:
+    path: '/category/alevinage'
+    controller: 'App\Controller\CategoryController::alevinage'
+    methods: ['GET']
+
+
+category_ca:
+    path: '/category/ca'
+    controller: 'App\Controller\CategoryController::ca'
+    methods: ['GET']
+
+category_ag:
+    path: '/category/ag'
+    controller: 'App\Controller\CategoryController::ag'
+    methods: ['GET']
+
+category_nettoyage_sites:
+    path: '/category/ns'
+    controller: 'App\Controller\CategoryController::ns'
+    methods: ['GET']
+
+category_nettoyage_departement:
+    path: '/category/nd'
+    controller: 'App\Controller\CategoryController::nd'
+    methods: ['GET']
+
+category_info_parc:
+    path: '/category/ip'
+    controller: 'App\Controller\CategoryController::ip'
+    methods: ['GET']
+
+category_rsg:
+    path: '/category/rsg'
+    controller: 'App\Controller\CategoryController::rsg'
+    methods: ['GET']
+
+category_ap:
+    path: '/category/ap'
+    controller: 'App\Controller\CategoryController::ap'
+    methods: ['GET']
+
+category_presentation:
+    path: '/category/presentation'
+    controller: 'App\Controller\CategoryController::presentation'
+    methods: ['GET']
+
+category_cd:
+    path: '/category/cd'
+    controller: 'App\Controller\CategoryController::cd'
+    methods: ['GET']
+    
+category_pcn:
+    path: '/category/pcn'
+    controller: 'App\Controller\CategoryController::pcn'
+    methods: ['GET']
+
+category_poissons:
+    path: '/category/poissons'
+    controller: 'App\Controller\CategoryController::poissons'
+    methods: ['GET']
+
+category_concours:
+    path: '/category/concours'
+    controller: 'App\Controller\CategoryController::concours'
+    methods: ['GET']
+
+category_animations:
+    path: '/category/animations'
+    controller: 'App\Controller\CategoryController::animations'
+    methods: ['GET']
+
+category_sir:
+    path: '/category/sir'
+    controller: 'App\Controller\CategoryController::sir'
+    methods: ['GET']
+
+category_bp:
+    path: '/category/bp'
+    controller: 'App\Controller\CategoryController::bp'
+    methods: ['GET']
+
+category_depositaires:
+    path: '/category/depositaires'
+    controller: 'App\Controller\CategoryController::depositaires'
+    methods: ['GET']
+
+category_sn:
+    path: '/category/sn'
+    controller: 'App\Controller\CategoryController::sn'
+    methods: ['GET']
+
+category_sp:
+    path: '/category/sp'
+    controller: 'App\Controller\CategoryController::sp'
+    methods: ['GET']
+
+category_ml:
+    path: '/category/ml'
+    controller: 'App\Controller\CategoryController::ml'
+    methods: ['GET']
+
+
+admin_register:
+    path: /register
+    controller: App\Controller\AdminController::register
+
+
+
+# config/routes.yaml
+
+mentions_legales:
+    path: /mentions-legales
+    controller: App\Controller\MentionsLegalesController::mentionsLegales

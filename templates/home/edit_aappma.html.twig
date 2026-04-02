@@ -1,0 +1,11 @@
+{# templates/home/edit_aappma.html.twig #}
+{% extends 'base.html.twig' %}
+
+{% block body %}
+    <h1>Edit AAPPMA</h1>
+
+    {{ form_start(form) }}
+        {{ form_widget(form) }}
+        <button type="submit" class="btne">Save</button>
+    {{ form_end(form) }}
+{% endblock %}

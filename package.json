@@ -1,0 +1,30 @@
+{
+  "name": "brochet",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "directories": {
+    "test": "tests"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "build": "webpack"
+
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/VacheronAlyssa/brochet.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/VacheronAlyssa/brochet/issues"
+  },
+  "homepage": "https://github.com/VacheronAlyssa/brochet#readme",
+  "devDependencies": {
+    "@hotwired/stimulus": "^3.0.0",
+    "@symfony/ux-autocomplete": "file:vendor/symfony/ux-autocomplete/assets",
+    "tom-select": "^2.2.2"
+  }
+}

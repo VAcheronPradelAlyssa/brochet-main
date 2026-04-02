@@ -1,0 +1,14 @@
+{# templates/article/show.html.twig #}
+{% extends 'base.html.twig' %}
+
+{% block body %}
+    <h1>{{ article.title }}</h1>
+
+        <div class="content">
+        {{ article.content | raw }}
+    </div>
+
+    {% if app.user %}
+<a href="{{ path('article_index') }}">Retour à la liste des articles</a>
+{% endif %}
+{% endblock %}

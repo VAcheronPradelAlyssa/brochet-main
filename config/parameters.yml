@@ -1,0 +1,6 @@
+parameters:
+    database_host: aappmabrmd56.mysql.db
+    database_port: null
+    database_name: aappmabrmd56
+    database_user: aappmabrmd56
+    database_password: Vilaine56

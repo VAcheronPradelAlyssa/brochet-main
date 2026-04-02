@@ -1,0 +1,24 @@
+{# templates/category/index.html.twig #}
+
+{% extends 'base.html.twig' %}
+
+{% block title %}Categories{% endblock %}
+
+{% block body %}
+    <h1>Categories</h1>
+
+    <ul>
+        {% for category in categories %}
+            <li>
+                {{ category.name }}
+                <form method="post" action="{{ path('category_delete', {'id': category.id}) }}" style="display: inline-block;">
+                    <input type="hidden" name="_token" value="{{ csrf_token('delete_category' ~ category.id) }}">
+                    <button type="submit">Delete</button>
+                </form>
+            </li>
+        {% endfor %}
+    </ul>
+    
+    {# Add a link to create a new category #}
+    <a href="{{ path('category_new') }}">New Category</a>
+{% endblock %}

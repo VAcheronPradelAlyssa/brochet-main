@@ -1,0 +1,236 @@
+
+
+/* Ajoutez ce code à votre fichier CSS */
+.aappma-description {
+    font-size: 1rem; /* Utilisation de rem pour une taille de police relative */
+    font-size: 1rem; /* Utilisation de rem pour une taille de police relative */
+    color: #555;
+    transition: color 0.3s ease;
+    transition: color 0.3s ease;
+}
+
+.aappma-info {
+    text-align: center;
+    padding: 2rem; /* Utilisation de rem pour une marge relative */
+    padding: 2rem; /* Utilisation de rem pour une marge relative */
+}
+
+.aappma-title {
+    font-size: 1.5rem; /* Utilisation de rem pour une taille de police relative */
+    margin-bottom: 1rem; /* Utilisation de rem pour une marge relative */
+    color: #3066BE;
+    font-size: 1.5rem; /* Utilisation de rem pour une taille de police relative */
+    margin-bottom: 1rem; /* Utilisation de rem pour une marge relative */
+    color: #3066BE;
+}
+.btne {
+    display: inline-block;
+    padding: 1rem 2rem;
+    margin: 0.5rem;
+    padding: 1rem 2rem;
+    margin: 0.5rem;
+    text-align: center;
+    text-decoration: none;
+    background-color: #88B04B;
+    color: #fff;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.btne:hover {
+    background-color: #3066BE;
+    transform: scale(1.1);
+    background-color: #3066BE;
+    transform: scale(1.1);
+    color: #fff;
+}
+
+.btn-danger {
+    background-color: #dc3545;
+}
+
+.btn-primary {
+    background-color: #88B04B;
+}
+
+.btn-success {
+    background-color: #28a745;
+}
+
+.btn-warning {
+    background-color: #FFD700;
+    background-color: #FFD700;
+}
+.card {
+    width: 100%; /* Utilisation de pourcentage pour une largeur relative */
+    width: 100%; /* Utilisation de pourcentage pour une largeur relative */
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    background-color: aliceblue;
+    transition: transform 0.3s ease;
+    height: 100%;
+
+}
+.card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.card:hover {
+    transform: scale(1.05);
+    transform: scale(1.05);
+}
+
+.card a {
+    margin-top: 1rem;
+    margin-top: 1rem;
+}
+
+.card-body {
+    padding: 1.5rem;
+    padding: 1.5rem;
+}
+
+.card-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+
+    gap: 2rem; /* Utilisation de rem pour un espacement relatif */
+}
+
+.card-footer {
+    background-color: #88B04B;
+    padding: 1rem;
+    padding: 1rem;
+    text-align: center;
+    color: #fff;
+}
+
+.card-header {
+    background-color: #88B04B;
+    padding: 1rem;
+    background-color: #88B04B;
+    padding: 1rem;
+    text-align: center;
+    border-bottom: 1px solid #ddd;
+}
+
+.card-text {
+    color: #555;
+}
+
+.card-title {
+    font-size: 1.25rem;
+    color: #3066BE;
+}
+.carousel-inner img {
+    max-height: 255px; /* Ajustez la hauteur maximale selon vos besoins */
+    width: auto; /* Permet à la largeur de s'ajuster automatiquement en proportion */
+    margin: auto; /* Centre l'image horizontalement */
+    object-fit: contain; /* Évite la déformation de l'image tout en la contenant dans les dimensions spécifiées */
+    border-radius: 10px; /* Coins arrondis pour le carrousel */
+
+}
+
+.carousel-inner {
+    border-radius: 10px; /* Coins arrondis pour le carrousel */
+    overflow: hidden; /* Masque les images dépassant des coins arrondis */
+}
+
+
+.center-content {
+    text-align: center;
+    margin: auto;
+    width: 90%; /* Utilisation de pourcentage pour une largeur relative */
+    padding: 2rem;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    width: 90%; /* Utilisation de pourcentage pour une largeur relative */
+    padding: 2rem;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+}
+
+.center-content img {
+    max-width: 100%;
+    margin-bottom: 1.5rem;
+}
+
+.content {
+    margin: 5%;
+    max-width: 100%;
+    margin-bottom: 1.5rem;
+}
+
+.content {
+    margin: 5%;
+}
+
+.container {
+    margin-top: 3rem; /* Utilisation de rem pour un espacement relatif */
+    margin-top: 3rem; /* Utilisation de rem pour un espacement relatif */
+}
+
+.dropdown-item {
+    color: #ffffff;
+    transition: color 0.3s ease, background-color 0.3s ease;
+    color: #ffffff;
+    transition: color 0.3s ease, background-color 0.3s ease;
+}
+
+.dropdown-item:hover {
+    color: #ffffff;
+    background-color: #218838;
+    color: #ffffff;
+    background-color: #218838;
+}
+
+.dropdown-menu {
+    background-color: #28a745;
+    background-color: #28a745;
+}
+
+.navbar-light .navbar-nav .nav-link {
+    
+    font-size: 0.87rem; /* Ajustez la taille du texte selon vos préférences */
+    font-weight: normal;
+    transition: transform 0.2s ease;
+    font-size: 0.87rem; /* Ajustez la taille du texte selon vos préférences */
+    font-weight: normal;
+    transition: transform 0.2s ease;
+}
+.navbar-light .navbar-nav .nav-link:hover {
+    font-weight: bold;
+    font-weight: bold;
+}
+
+.text-muted {
+    color: #6c757d;
+}
+
+h1, h2 {
+    margin: 5%;
+    text-align: center;
+}
+
+.card_img {
+    width: 25%; /* Ajustez cette valeur en fonction de vos préférences */
+    margin: 10px;
+    box-sizing: border-box;
+}
+/*.navbar{
+    background-color: #Ebf2fa;
+}
+*/
+.footer_bas {
+    background-color: #Ebf2fa;
+
+}
+.navbar-nav .nav-link.active {
+    font-weight: bold;
+}

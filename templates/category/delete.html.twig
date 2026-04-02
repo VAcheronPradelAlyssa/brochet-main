@@ -1,0 +1,18 @@
+{# templates/category/delete.html.twig #}
+
+{% extends 'base.html.twig' %}
+
+{% block title %}Delete Category{% endblock %}
+
+{% block body %}
+    <h1>Delete Category</h1>
+
+    <form method="post" action="{{ path('category_delete', {'id': category.id}) }}" onsubmit="return confirm('Are you sure?')">
+        {{ csrf_token('delete' ~ category.id) }}
+        <input type="hidden" name="_method" value="DELETE">php bin/console server:run
+      
+        <button type="submit" >Delete</button>
+    </form>
+
+    <a href="{{ path('category_index') }}">Back to categories</a>
+{% endblock %}
